@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 <!-- markdownlint-disable MD024 -->
 
+## [2.3.1] - 2026-12-15
+
+### <!-- 1 --> 🚀 Added
+
+- Add SLOW_ADDR_POLL_RESPONSE by default by \@TMRh20 in [#285](https://github.com/nRF24/RF24Network/pull/285)
+
+### <!-- 9 --> 🗨️ Changed
+
+- Update README with banner by \@TMRh20 in [#283](https://github.com/nRF24/RF24Network/pull/283)
+
+[2.3.1]: https://github.com/nRF24/RF24Network/compare/v2.3.0...v2.3.1
+
+Full commit diff: [`v2.3.0...v2.3.1`][2.3.1]
+
 ## [2.3.0] - 2026-10-30
 
 ### <!-- 1 --> 🚀 Added
@@ -16,6 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Update CMakeLists.txt by \@TMRh20 in [#280](https://github.com/nRF24/RF24Network/pull/280)
 - Memory fixes by \@TMRh20 in [#281](https://github.com/nRF24/RF24Network/pull/281)
+- Bump version to v2.3.0 by \@TMRh20 in [`6ccc252`](https://github.com/nRF24/RF24Network/commit/6ccc252c00554da18e66e2505e92b0603b42dd1d)
 
 [2.3.0]: https://github.com/nRF24/RF24Network/compare/v2.2.1...v2.3.0
 
